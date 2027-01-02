@@ -7,12 +7,12 @@
 [![Project Website](https://jcdc.dev/badge/Project%20Website/primary/laptop)](https://jcdc.dev/umbraco-packages/simple-workspace-views)
 
 
-This packages aims to help developers quickly put together Umbraco Workspace Views using C#.
+This package aims to help developers quickly put together Umbraco Workspace Views using C#.
 
 Looking for Umbraco Content Apps? Check out [Umbraco.Community.SimpleContentApps](https://github.com/jcdcdev/Umbraco.Community.SimpleContentApps)
 
 - C# Workspace View creation
-- No javascript or umbraco-package.json files required
+- No JavaScript or umbraco-package.json files required
 - Supports both Views & View Components
 - Easy to define section permissions
 
@@ -29,8 +29,6 @@ dotnet add package Umbraco.Community.SimpleWorkspaceViews
 > [!NOTE]
 > This project takes security and support seriously.
 > Please visit the [Security](https://github.com/jcdcdev/Umbraco.Community.SimpleWorkspaceViews?tab=security-ov-file) page for more information.
-
-
 
 ## Contributing
 
